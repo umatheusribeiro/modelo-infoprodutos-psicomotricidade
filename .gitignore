@@ -1,0 +1,34 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+node_modules/
+
+# senhas e chaves
+.env*
+*.key
+*.pem
+credentials*.json
+token.json
+*-token.json
+*_token.json
+
+# dados de pessoas: ficam no Drive com acesso restrito ou no sistema de gestão
+/privado/
+*matricula-preenchida*
+*anamnese-preenchida*
+*laudo*
+*.xlsx
+*.xls
+*.csv
+
+# vídeo e áudio pesam: ficam no computador e no Drive
+/video/projetos/
+*.mov
+*.mp4
+*.m4a
+*.wav
+*.mp3
+
+# só deste computador
+.claude/settings.local.json
+CLAUDE.local.md
