@@ -9,7 +9,9 @@ Este repositório é a **fonte única** de uma marca de infoprodutos com exercí
 3. Não conseguiu abrir o repositório? **Diga isso** e pare. Não responda de memória como se tivesse lido.
 4. No fim, cite os arquivos que usou.
 
-Se `projeto/visao.md` ainda tiver "**Configuração:** PENDENTE", ofereça a skill `comecar`. Com pressa, faça o pedido e lembre depois.
+## Primeira conversa: configure sozinho
+
+Se `projeto/visao.md` ainda tiver "**Configuração:** PENDENTE", o repositório é novo. Na **primeira mensagem** da pessoa, mesmo que seja só "oi", siga a skill `comecar` e já faça a primeira rodada de perguntas. Não espere ela pedir. Se vier um pedido urgente, atenda e retome a configuração em seguida.
 
 ## Onde está cada coisa
 
@@ -42,6 +44,13 @@ Quando o pedido combinar, abra o arquivo e siga.
 | Conferir antes de publicar | `skills/revisar/SKILL.md` |
 | Editar vídeo de pessoa falando | `skills/editar-video/SKILL.md` |
 | Guardar no GitHub | `skills/salvar/SKILL.md` |
+
+## Agentes
+
+No Claude Code, digite `/AIOS:agents:nome`. Em outra IA, leia o arquivo do agente e trabalhe como ele. A lista está em `agentes/README.md`.
+
+- `agentes/`: dia a dia e squad digital. É a escolha padrão.
+- `.aios-core/`: AIOS original, para criar site, aplicativo ou sistema. Leia só quando a pessoa chamar um desses agentes ou pedir um sistema. As regras dele, como a exclusividade do `devops` para enviar ao GitHub, valem só nesses projetos. As regras abaixo valem sempre.
 
 ## Regras que não mudam
 

@@ -8,7 +8,7 @@ Central de uma marca de infoprodutos com exercícios e atividades para psicomotr
 2. Em **Owner**, escolha a **sua** conta. Dê um nome e marque **Private**.
 3. Trabalhe só na sua cópia. Este modelo fica como está.
 4. Conecte o ChatGPT e o Claude à sua cópia.
-5. Peça: **"Leia o AGENTS.md e siga a skill comecar."**
+5. Abra a pasta no Claude Code ou no Codex e escreva **"oi"**. Ele percebe que é novo e começa a perguntar. No chat, peça: "Leia o AGENTS.md e siga a skill comecar".
 
 Depois, preencha primeiro a linha de trabalho em `conhecimento/psicomotricidade/fundamentos.md`.
 
@@ -62,11 +62,15 @@ design-system/  cores, fontes, peças, fotos
 conhecimento/   psicomotricidade, estudos, fontes, leis
 conteudo/       calendário e roteiros
 video/          como editar vídeo
-agentes/        dez papéis que a IA assume
+agentes/        dia a dia e squad digital
 skills/         passo a passo das tarefas
 ```
 
-`.claude/` e `.agents/` são atalhos para o Claude e o Codex encontrarem `agentes/` e `skills/`. Não precisa mexer.
+`.claude/` e `.agents/` são atalhos para o Claude e o Codex. `.aios-core/` é o AIOS original. Não precisa mexer em nenhum deles, nem selecionar essas pastas ao conectar o chat.
+
+## Chamar um agente
+
+No Claude Code, digite `/` e o nome: `/AIOS:agents:copywriter`. A lista completa está em [agentes/README.md](agentes/README.md).
 
 ## Mudar um arquivo pelo site
 

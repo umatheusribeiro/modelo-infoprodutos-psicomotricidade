@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && grep -q 'Configura.*PENDENTE' projeto/visao.md && cat .claude/hooks/boas-vindas.json || true"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -15,6 +15,12 @@ A pessoa pode nunca ter usado GitHub. Faça por ela e explique em uma frase.
 - Já preenchido? Mostre e pergunte antes de mudar.
 - Dado de paciente, aluno ou comprador, documento ou senha no chat: não grave e avise.
 
+## Antes das perguntas
+
+1. Abra com uma frase: "Oi! Vou te fazer perguntas em rodadas curtas para deixar tudo com a cara do seu projeto. Pode responder do seu jeito e pular o que não souber." Faça a rodada 1 **na mesma mensagem**.
+2. Se você tem terminal, confira sem perguntar: `gh repo view --json owner,visibility`. A cópia precisa ser **dela** e **privada**. Não é? Explique e ajude a resolver antes de gravar respostas. Sem `gh`, pergunte.
+3. Alguma rodada já gravada? Diga o que já sabe e continue da primeira com `PENDENTE`.
+
 ## Rodadas
 
 1. **A marca** → `projeto/visao.md`: nome, propósito, quem assina, situação.
@@ -28,4 +34,4 @@ A pessoa pode nunca ter usado GitHub. Faça por ela e explique em uma frase.
 
 ## Fim
 
-Troque a linha **Configuração** de `projeto/visao.md` por "feita em (data)". Mostre um resumo de até 20 linhas, corrija e liste o que ficou `PENDENTE`. Ofereça a skill `salvar`.
+Troque a linha **Configuração** de `projeto/visao.md` por "feita em (data)". Mostre um resumo de até 20 linhas, corrija e liste o que ficou `PENDENTE`. Apresente os três agentes mais úteis para o foco dela, com o comando de cada um. Ofereça a skill `salvar`.
